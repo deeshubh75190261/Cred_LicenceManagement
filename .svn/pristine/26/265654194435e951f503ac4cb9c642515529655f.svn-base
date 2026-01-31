@@ -1,0 +1,13 @@
+#Profile Properties
+spring.profiles.active=dev
+#spring.profiles.active=qc
+#spring.profiles.active=uat
+#spring.profiles.active=PROD
+spring.main.allow-bean-definition-overriding=true
+
+#server configuration
+server.port=8070
+
+#session timeout configuration
+server.servlet.session.timeout=1800
+
